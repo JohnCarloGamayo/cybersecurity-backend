@@ -16,6 +16,7 @@ app.add_middleware(
         "https://frontend-4a4vsx6gr-johncarlogamayos-projects.vercel.app",
         "https://frontend-johncarlogamayos-projects.vercel.app",
     ],
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
